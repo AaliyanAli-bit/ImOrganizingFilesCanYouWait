@@ -1,0 +1,4 @@
+IMPORTANT: Submit Python Module 2 assignments
+TODO: Review file handling modes
+TODO: Practice Geometry Dash wave click consistency
+IMPORTANT: Backup all project files
